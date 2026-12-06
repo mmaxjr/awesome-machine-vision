@@ -146,7 +146,7 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-05 for current model and deployment directions:
+Resources reviewed on 2026-12-06 for current model and deployment directions:
 
 - [YOLO26 model documentation](https://docs.ultralytics.com/models/) - Current Ultralytics model family covering detection, segmentation, semantic segmentation, depth, classification, pose, and oriented bounding boxes, with export paths for edge deployment.
 - [SAM 3](https://github.com/facebookresearch/sam3) - Promptable concept segmentation for images and video using text or visual examples. Check the repository license and access requirements before using it in a product.
@@ -204,6 +204,7 @@ Resources reviewed on 2026-12-05 for current model and deployment directions:
 - [ZoomLynx](https://github.com/Skywalker-yqz/ZoomLynx) - High-resolution visual reasoning agent with released inference, training, and evaluation code, using learned zoom decisions and evidence regions.
 - [EmbodiVerse](https://github.com/MirroS-Lab/EmbodiVerse) - Open-world embodied AI benchmark with real-to-sim visual tasks, a released evaluation client, and physics-verified rollouts across diverse robot embodiments.
 - [VLA Evaluation Harness](https://github.com/allenai/vla-evaluation-harness) - Reproducible framework for evaluating vision-language-action models across robot simulation benchmarks, with Docker-based runs and a rebuilt comparison leaderboard.
+- [RadGB](https://github.com/RadGB/RadGB) - Joint radar-RGB driving video generation project with camera-radar alignment, scene conditioning, and evaluation for adverse weather and low-visibility perception.
 - [Vision-Language Models for Edge Networks](https://arxiv.org/abs/2502.07855) - Survey of compression, quantization, distillation, hardware, privacy, and deployment constraints for VLMs at the edge.
 
 When evaluating a new model, compare more than benchmark accuracy: measure latency on the target hardware, memory use, power draw, licensing, export stability, calibration, false-alert rate, and behavior under the actual camera conditions.
