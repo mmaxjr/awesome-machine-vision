@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-07 for current model and deployment directions:
+Resources reviewed on 2026-12-10 for current model and deployment directions:
 
+- [OpenEmbed](https://github.com/UCSC-VLAA/OpenEmbed) - Open multimodal embedding models for images, document pages, and image-text retrieval, with public training data, code, weights, and evaluation tools.
 - [YOLO26 model documentation](https://docs.ultralytics.com/models/) - Current Ultralytics model family covering detection, segmentation, semantic segmentation, depth, classification, pose, and oriented bounding boxes, with export paths for edge deployment.
 - [SAM 3](https://github.com/facebookresearch/sam3) - Promptable concept segmentation for images and video using text or visual examples. Check the repository license and access requirements before using it in a product.
 - [SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects) - Image-to-3D reconstruction of object shape, texture, and layout, useful for inspection, simulation, and 3D asset workflows.
