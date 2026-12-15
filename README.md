@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-14 for current model and deployment directions:
+Resources reviewed on 2026-12-15 for current model and deployment directions:
 
+- [RemovalForcing](https://github.com/showlab/RemovalForcing) - Official AAAI 2027 implementation for video object and effect erasing using privileged on-policy distillation.
 - [Edit2Perceive](https://github.com/showlab/Edit2Perceive) - Official CVPR 2026 implementation using image-editing diffusion models for dense perception tasks such as depth, surface normals, and interactive matting.
 - [OpenCV 2026 Technical Committee](https://github.com/opencv/opencv/wiki/2026) - Official engineering notes covering OpenCV 5.1, ONNX coverage, backend work, hardware acceleration, and current computer-vision development priorities.
 - [Xiaomi-Lens-0](https://github.com/xiaomi-research/xiaomi-lens-0) - Compact 4B multimodal model for pixel-level grounding, referring and reasoning segmentation, with released training code, weights, and LensBench evaluation data.
