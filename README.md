@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-15 for current model and deployment directions:
+Resources reviewed on 2026-12-16 for current model and deployment directions:
 
+- [WeMM-Video](https://github.com/Tencent/WeMM-Video) - Official Tencent WeChat Vision repository for omni-modal video understanding and reasoning across audio, image, and text.
 - [RemovalForcing](https://github.com/showlab/RemovalForcing) - Official AAAI 2027 implementation for video object and effect erasing using privileged on-policy distillation.
 - [Edit2Perceive](https://github.com/showlab/Edit2Perceive) - Official CVPR 2026 implementation using image-editing diffusion models for dense perception tasks such as depth, surface normals, and interactive matting.
 - [OpenCV 2026 Technical Committee](https://github.com/opencv/opencv/wiki/2026) - Official engineering notes covering OpenCV 5.1, ONNX coverage, backend work, hardware acceleration, and current computer-vision development priorities.
