@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-16 for current model and deployment directions:
+Resources reviewed on 2026-12-17 for current model and deployment directions:
 
+- [VideoPkg](https://github.com/HKU-MMLab/VideoPkg) - Official implementation for small video agents that combine code-as-action, evidence grounding, and long-video understanding.
 - [WeMM-Video](https://github.com/Tencent/WeMM-Video) - Official Tencent WeChat Vision repository for omni-modal video understanding and reasoning across audio, image, and text.
 - [RemovalForcing](https://github.com/showlab/RemovalForcing) - Official AAAI 2027 implementation for video object and effect erasing using privileged on-policy distillation.
 - [Edit2Perceive](https://github.com/showlab/Edit2Perceive) - Official CVPR 2026 implementation using image-editing diffusion models for dense perception tasks such as depth, surface normals, and interactive matting.
