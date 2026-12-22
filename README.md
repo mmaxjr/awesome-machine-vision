@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-21 for current model and deployment directions:
+Resources reviewed on 2026-12-22 for current model and deployment directions:
 
+- [DIRA](https://github.com/microsoft/DIRA) - Microsoft research framework combining satellite imagery, vision-language agents, and active learning for Earth mapping.
 - [ViTTT](https://github.com/LeapLabTHU/ViTTT) - Official CVPR 2026 repository for Vision Test-Time Training, targeting adaptable visual models with linear-complexity updates.
 - [DepthART](https://github.com/xuefeng-cvr/DepthART) - Official ACMMM 2026 code for compact monocular depth estimation models designed for practical deployment.
 - [Sparrow](https://github.com/Solenvo/sparrow) - Lightweight Apache 2.0 model for real-time object detection and instance segmentation with a 2.72M-parameter footprint.
