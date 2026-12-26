@@ -555,6 +555,7 @@ Production evaluation checklist:
 - [WebRTC](https://webrtc.org/) - Real-time browser video transport.
 - [RTSP](https://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol) - Common IP camera streaming protocol.
 - [SRS](https://github.com/ossrs/srs) - Simple Realtime Server for streaming.
+- [Distributed YOLO inference with rstream](https://rstream.io/guides/run-edge-vision-inference-on-your-own-machines-with-rstream) - Python example that sends camera frames to private inference workers and matches detections to frames when switching workers.
 
 ## Temporal Event Reasoning
 
