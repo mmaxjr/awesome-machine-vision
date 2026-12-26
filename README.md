@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-25 for current model and deployment directions:
+Resources reviewed on 2026-12-26 for current model and deployment directions:
 
+- [VisualNeedle](https://github.com/Tencent-Hunyuan/VisualNeedle) - Benchmark and evaluation harness for finding visual evidence in information-dense images.
 - [Plain Mask Transformer](https://github.com/tue-mps/pmt) - Official image and video segmentation code using a lightweight decoder with frozen vision encoders.
 - [H2-DETR](https://github.com/Intellindust-AI-Lab/H2-DETR) - Real-time object detector using a hierarchical hybrid vision transformer, with an emphasis on small objects.
 - [ZipDepth](https://github.com/fabiotosi92/ZipDepth) - Official ECCV 2026 implementation of lightweight zero-shot monocular depth estimation for edge devices and GPUs.
