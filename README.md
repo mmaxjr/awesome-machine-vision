@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-26 for current model and deployment directions:
+Resources reviewed on 2026-12-27 for current model and deployment directions:
 
+- [Metric6D](https://github.com/gaoxiang12/Metric6D) - CAD-conditioned 6D object pose estimation and video tracking for industrial and tabletop scenes.
 - [VisualNeedle](https://github.com/Tencent-Hunyuan/VisualNeedle) - Benchmark and evaluation harness for finding visual evidence in information-dense images.
 - [Plain Mask Transformer](https://github.com/tue-mps/pmt) - Official image and video segmentation code using a lightweight decoder with frozen vision encoders.
 - [H2-DETR](https://github.com/Intellindust-AI-Lab/H2-DETR) - Real-time object detector using a hierarchical hybrid vision transformer, with an emphasis on small objects.
