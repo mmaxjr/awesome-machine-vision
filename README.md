@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-27 for current model and deployment directions:
+Resources reviewed on 2026-12-28 for current model and deployment directions:
 
+- [Zero-Shot Vision Learners](https://github.com/liuwei1206/zeroshot-VL) - Evaluation code for depth estimation and segmentation using frozen image-editing models.
 - [Metric6D](https://github.com/gaoxiang12/Metric6D) - CAD-conditioned 6D object pose estimation and video tracking for industrial and tabletop scenes.
 - [VisualNeedle](https://github.com/Tencent-Hunyuan/VisualNeedle) - Benchmark and evaluation harness for finding visual evidence in information-dense images.
 - [Plain Mask Transformer](https://github.com/tue-mps/pmt) - Official image and video segmentation code using a lightweight decoder with frozen vision encoders.
