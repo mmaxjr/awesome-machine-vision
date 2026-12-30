@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2026-12-29 for current model and deployment directions:
+Resources reviewed on 2026-12-30 for current model and deployment directions:
 
+- [FoundationStereo](https://github.com/NVlabs/FoundationStereo) - NVIDIA's zero-shot stereo depth estimation with pretrained weights, point-cloud demos, and ONNX/TensorRT and Jetson instructions. Review the separate commercial-use options before deployment.
 - [FreqFusion](https://github.com/Linwei-Chen/FreqFusion) - Frequency-aware feature fusion for dense image prediction, with a PyPI package released in December 2026.
 - [Zero-Shot Vision Learners](https://github.com/liuwei1206/zeroshot-VL) - Evaluation code for depth estimation and segmentation using frozen image-editing models.
 - [Metric6D](https://github.com/gaoxiang12/Metric6D) - CAD-conditioned 6D object pose estimation and video tracking for industrial and tabletop scenes.
