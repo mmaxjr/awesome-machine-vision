@@ -146,8 +146,9 @@ changing the region of interest.
 
 ## Recent Developments
 
-Resources reviewed on 2027-01-01 for current model and deployment directions:
+Resources reviewed on 2027-01-02 for current model and deployment directions:
 
+- [VGGT](https://github.com/facebookresearch/vggt) - Feed-forward estimation of camera parameters, depth, point maps, and 3D point tracks from images, with training code and COLMAP export. Check the license of the selected model checkpoint.
 - [MapAnything](https://github.com/facebookresearch/map-anything) - Metric 3D reconstruction from images and optional calibration, poses, or depth, with training tools and COLMAP export. Check the separate licenses for the pretrained model variants.
 - [MoGe-3](https://github.com/microsoft/MoGe) - Microsoft's monocular geometry model for metric point maps, depth, surface normals, and camera field of view, with pretrained weights and inference tools. MoGe-3 does not currently support macOS.
 - [FoundationStereo](https://github.com/NVlabs/FoundationStereo) - NVIDIA's zero-shot stereo depth estimation with pretrained weights, point-cloud demos, and ONNX/TensorRT and Jetson instructions. Review the separate commercial-use options before deployment.
